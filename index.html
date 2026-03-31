@@ -1,0 +1,279 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dennese Devine - Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet">
+    <style>
+      @keyframes flipIn3D {
+          0% {
+              opacity: 0;
+              transform: perspective(800px) rotateX(60deg) translateY(15px) translateZ(-30px);
+          }
+          100% {
+              opacity: 1;
+              transform: perspective(800px) rotateX(0deg) translateY(0) translateZ(0);
+          }
+      }
+      @keyframes fadeInRise {
+          0% { opacity: 0; transform: translateY(10px); }
+          100% { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </head>
+  <body class="bg-neutral-900 min-h-screen w-full flex justify-center py-12 px-4 sm:px-6 text-neutral-300 antialiased selection:bg-violet-500/30" style="font-family: 'Inter', sans-serif;">
+    <!-- Background Ambient Glow -->
+    <div class="fixed inset-0 flex items-center justify-center pointer-events-none z-0">
+      <div class="w-[40vw] h-[40vw] bg-violet-500/10 rounded-full blur-[120px]"></div>
+    </div>
+
+    <!-- Centered Card Layout -->
+    <main class="w-full max-w-4xl relative z-10">
+      <!-- Glass Visual Style Card -->
+      <article class="bg-neutral-800/30 backdrop-blur-xl border border-zinc-800 rounded-3xl p-8 sm:p-12 shadow-[0_0_50px_-15px_rgba(0,0,0,0.5)]">
+        <header class="mb-10 text-center border-b border-zinc-800/50 pb-8">
+          <h1 class="text-4xl sm:text-5xl font-normal tracking-tight text-white mb-4" style="font-family: 'IBM Plex Serif', serif; animation: fadeInRise 0.8s ease-out forwards;">
+            Dennese Devine
+          </h1>
+          <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-sm text-neutral-400 font-light" style="opacity: 0; animation: fadeInRise 0.8s ease-out forwards; animation-delay: 0.2s;">
+            <span class="flex items-center gap-1.5">
+              <iconify-icon icon="lucide:mail"></iconify-icon>
+              d3v07@iastate.edu
+            </span>
+            <span class="hidden sm:inline text-zinc-700">|</span>
+            <span class="flex items-center gap-1.5">
+              <iconify-icon icon="lucide:phone"></iconify-icon>
+              515-771-1007
+            </span>
+            <span class="hidden sm:inline text-zinc-700">|</span>
+            <span class="flex items-center gap-1.5">
+              <iconify-icon icon="lucide:map-pin"></iconify-icon>
+              Ames, IA
+            </span>
+            <span class="hidden sm:inline text-zinc-700">|</span>
+            <a href="https://www.linkedin.com/in/dennese-devine-19826a22a/" target="_blank" class="flex items-center gap-1.5 hover:text-violet-400 transition-colors">
+              <iconify-icon icon="lucide:linkedin"></iconify-icon>
+              LinkedIn
+            </a>
+          </div>
+        </header>
+
+        <div class="space-y-10 text-sm sm:text-base font-light text-neutral-400 leading-relaxed" style="opacity: 0; animation: fadeInRise 0.8s ease-out forwards; animation-delay: 0.4s;">
+          <!-- Objective -->
+          <section>
+            <h2 class="text-lg font-semibold text-neutral-200 mb-3 tracking-tight flex items-center gap-2">
+              <iconify-icon icon="lucide:target" class="text-violet-500"></iconify-icon>
+              Objective
+            </h2>
+            <p>
+              Seeking an internship in a biomedical or mechanical field starting
+              summer of 2026.
+            </p>
+          </section>
+
+          <!-- Education -->
+          <section>
+            <h2 class="text-lg font-semibold text-neutral-200 mb-3 tracking-tight flex items-center gap-2">
+              <iconify-icon icon="lucide:graduation-cap" class="text-violet-500"></iconify-icon>
+              Education
+            </h2>
+            <div class="bg-neutral-900/40 rounded-xl p-5 border border-zinc-800/50">
+              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-1">
+                <h3 class="font-medium text-neutral-200">
+                  Iowa State University, Ames, Iowa
+                </h3>
+                <span class="text-xs text-violet-400 font-medium bg-violet-500/10 px-2.5 py-1 rounded-full mt-2 sm:mt-0 w-fit">
+                  Expected Graduation: Dec 2029
+                </span>
+              </div>
+              <p>Bachelor of Science, Mechanical Engineering</p>
+            </div>
+          </section>
+
+          <!-- Professional Work Experience -->
+          <section>
+            <h2 class="text-lg font-semibold text-neutral-200 mb-3 tracking-tight flex items-center gap-2">
+              <iconify-icon icon="lucide:briefcase" class="text-violet-500"></iconify-icon>
+              Professional Work Experience
+            </h2>
+            <div class="space-y-4">
+              <div class="bg-neutral-900/40 rounded-xl p-5 border border-zinc-800/50 relative group hover:border-violet-500/30 transition-colors">
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-2">
+                  <div>
+                    <h3 class="font-medium text-neutral-200">
+                      Iowa National Guard, Camp Dodge, Johnston, IA
+                    </h3>
+                    <p class="text-sm text-neutral-500">
+                      MOS - Carpentry and Masonry (12w)
+                    </p>
+                  </div>
+                  <span class="text-xs text-neutral-500 mt-2 sm:mt-0 flex-shrink-0 bg-neutral-800/50 px-2 py-1 rounded-md">
+                    Dec 2023 – Present
+                  </span>
+                </div>
+                <ul class="list-disc list-outside ml-4 mt-3 space-y-1.5 text-sm">
+                  <li>
+                    Constructed wooden frameworks for various structures using
+                    hand and power tools.
+                  </li>
+                  <li>
+                    Read and interpreted blueprints to ensure accurate
+                    measurements and designs.
+                  </li>
+                  <li>
+                    Installed doors, windows, and stairs according to project
+                    specifications.
+                  </li>
+                  <li>Mixed mortars and laid down concrete blocks.</li>
+                  <li>
+                    Trowelled the surface of finished concrete floors for a
+                    smooth finish.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="bg-neutral-900/40 rounded-xl p-5 border border-zinc-800/50 relative group hover:border-violet-500/30 transition-colors">
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-2">
+                  <div>
+                    <h3 class="font-medium text-neutral-200">
+                      Menards, Hickman Road, Clive, IA
+                    </h3>
+                    <p class="text-sm text-neutral-500">Frontend Cashier</p>
+                  </div>
+                  <span class="text-xs text-neutral-500 mt-2 sm:mt-0 flex-shrink-0 bg-neutral-800/50 px-2 py-1 rounded-md">
+                    Feb 2025 – Jan 2026
+                  </span>
+                </div>
+                <ul class="list-disc list-outside ml-4 mt-3 space-y-1.5 text-sm">
+                  <li>
+                    Processed efficient and accurate cash, merchandise
+                    credits/coupon, cheque, debit/credit card payments using
+                    Point-of Sales system.
+                  </li>
+                  <li>
+                    Assisted customers with excellence services in-accordance to
+                    store policies and procedures.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- Additional Work Experience -->
+          <section>
+            <h2 class="text-lg font-semibold text-neutral-200 mb-3 tracking-tight flex items-center gap-2">
+              <iconify-icon icon="lucide:layers" class="text-violet-500"></iconify-icon>
+              Additional Work Experience
+            </h2>
+            <div class="bg-neutral-900/40 rounded-xl p-5 border border-zinc-800/50 relative group hover:border-violet-500/30 transition-colors">
+              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-2">
+                <div>
+                  <h3 class="font-medium text-neutral-200">
+                    Kohl’s, University Avenue, Clive/West Des Moines, IA
+                  </h3>
+                  <p class="text-sm text-neutral-500">Sales Associate</p>
+                </div>
+                <span class="text-xs text-neutral-500 mt-2 sm:mt-0 flex-shrink-0 bg-neutral-800/50 px-2 py-1 rounded-md">
+                  Feb 2023 – Aug 2024
+                </span>
+              </div>
+              <ul class="list-disc list-outside ml-4 mt-3 space-y-1.5 text-sm">
+                <li>
+                  Organised merchandise displays to enhance visual appeal of the
+                  store.
+                </li>
+                <li>
+                  Answered calls to provide store, products, and services
+                  information.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Leadership and Activities -->
+          <section>
+            <h2 class="text-lg font-semibold text-neutral-200 mb-3 tracking-tight flex items-center gap-2">
+              <iconify-icon icon="lucide:users" class="text-violet-500"></iconify-icon>
+              Leadership and Activities
+            </h2>
+            <div class="bg-neutral-900/40 rounded-xl p-5 border border-zinc-800/50 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
+              <div class="flex justify-between items-center border-b border-zinc-800/50 pb-2 sm:border-none sm:pb-0">
+                <span class="font-medium text-neutral-300">ROTC – Cadet</span>
+                <span class="text-xs text-neutral-500">Jan 2026–Present</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-zinc-800/50 pb-2 sm:border-none sm:pb-0">
+                <span class="font-medium text-neutral-300">
+                  Engineers without Border
+                </span>
+                <span class="text-xs text-neutral-500">Feb–Present</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-zinc-800/50 pb-2 sm:border-none sm:pb-0">
+                <span class="font-medium text-neutral-300">
+                  A.C.E. Mentor Programme
+                </span>
+                <span class="text-xs text-neutral-500">Oct 2022–2024</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-zinc-800/50 pb-2 sm:border-none sm:pb-0">
+                <span class="font-medium text-neutral-300">
+                  African Learning and Evolving
+                </span>
+                <span class="text-xs text-neutral-500">Present</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-zinc-800/50 pb-2 sm:border-none sm:pb-0">
+                <span class="font-medium text-neutral-300">NSBE – Member</span>
+                <span class="text-xs text-neutral-500">Present</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-zinc-800/50 pb-2 sm:border-none sm:pb-0">
+                <span class="font-medium text-neutral-300">
+                  Silver Cord Programme
+                </span>
+                <span class="text-xs text-neutral-500">Aug 2021–May 2025</span>
+              </div>
+              <div class="sm:col-span-2 pt-2 sm:pt-1 border-t sm:border-none border-zinc-800/50">
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start">
+                  <span>
+                    <span class="font-medium text-neutral-300">
+                      World Cultures Club
+                    </span>
+                    <span class="text-neutral-500 text-sm ml-1">
+                      – Co-President
+                    </span>
+                  </span>
+                  <span class="text-xs text-neutral-500 mt-1 sm:mt-0">
+                    Jan 2024–May 2025
+                  </span>
+                </div>
+                <p class="text-sm mt-1 text-neutral-500">
+                  Organised the club’s annual event, International Night.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Skills -->
+          <section>
+            <h2 class="text-lg font-semibold text-neutral-200 mb-3 tracking-tight flex items-center gap-2">
+              <iconify-icon icon="lucide:wrench" class="text-violet-500"></iconify-icon>
+              Skills
+            </h2>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="bg-neutral-800/60 border border-zinc-700/80 text-neutral-300 px-3 py-1.5 rounded-lg text-sm hover:border-violet-500/40 transition-colors">
+                AutoCAD (Fusion 360)
+              </span>
+              <span class="bg-neutral-800/60 border border-zinc-700/80 text-neutral-300 px-3 py-1.5 rounded-lg text-sm hover:border-violet-500/40 transition-colors">
+                Basic Coding (Scratch, Vex5)
+              </span>
+              <span class="bg-neutral-800/60 border border-zinc-700/80 text-neutral-300 px-3 py-1.5 rounded-lg text-sm hover:border-violet-500/40 transition-colors">
+                Wooden Frameworks
+              </span>
+              <span class="bg-neutral-800/60 border border-zinc-700/80 text-neutral-300 px-3 py-1.5 rounded-lg text-sm hover:border-violet-500/40 transition-colors">
+                Customer Service
+              </span>
+            </div>
+          </section>
+        </div>
+      </article>
+    </main>
+  
+</body></html>
